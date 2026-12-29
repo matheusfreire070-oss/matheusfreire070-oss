@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Matheus 👋
 
-<!--
-**matheusfreire070-oss/matheusfreire070-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Python com foco em **backend e IA aplicada**.
+Formado em Jogos Digitais (Estácio) e mestrando em Inteligência
+Artificial (Alura, conclusão prevista para meados de 2027).
 
-Here are some ideas to get you started:
+## O que eu faço
+- APIs e backend com **Python e FastAPI**
+- Bancos de dados **SQL e SQLite**
+- **IA aplicada**, com inteligência semântica em NPCs de jogos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+- **App de calorias fitness** — aplicativo feito integralmente em
+  Python, com FastAPI e persistência em SQL/SQLite.
+- **NPC com inteligência semântica** — comportamento inteligente
+  de personagem usando conceitos de IA em ambiente de jogo.
+
+## Contato
+- E-mail: matheusfreire070@gmail.com
+- Rio de Janeiro, RJ
